@@ -36,3 +36,10 @@ document.getElementById('formulario').addEventListener('submit', function (event
   evento.preventDefault();
   enviar();
 });
+
+var banner = document.querySelector('.banner');
+var botonPausa = document.getElementById('pausa-banner');
+botonPausa.addEventListener('click', function () {
+  var pausado = banner.classList.toggle('banner--pausado');
+  botonPausa.textContent = pausado ? 'Reanudar animación' : 'Pausar animación';
+});

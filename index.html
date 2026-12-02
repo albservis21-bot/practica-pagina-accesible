@@ -34,7 +34,7 @@
       <div class="hero__texto">
         <h1 class="titulo-principal">Aceite de oliva virgen extra de Córdoba</h1>
         <p class="hero__descripcion">Elaborado en una almazara familiar de la Sierra Morena cordobesa. Cosechamos a mano y molemos en frío el mismo día.</p>
-        Descarga nuestro <a href="#">catálogo completo de aceites</a>.
+        <p class="hero__descripcion">Descarga nuestro <a href="#">catálogo completo de aceites</a>.</p>
       </div>
     </div>
 
@@ -55,8 +55,8 @@
         <h3 class="producto__nombre">Picual Cosecha Temprana</h3>
         <p class="producto__descripcion">Intenso y afrutado, con un amargor y picor muy marcados.</p>
         <p class="producto__precio">11,50 €</p>
-        <a class="producto__enlace" href="#">Más información<span class="solo-lectores"> sobre Virgen Extra Sierra</span></a>
-        <div class="boton" onclick="anadir('Picual Cosecha Temprana')">Añadir al carrito</div>
+        <a class="producto__enlace" href="#">Más información<span class="solo-lectores"> sobre Picual Cosecha Temprana</span></a>
+        <button type="button" class="boton" onclick="anadir('Picual Cosecha Temprana')">Añadir al carrito<span class="solo-lectores">: Picual Cosecha Temprana</span></button>
       </div>
 
       <div class="producto">
@@ -64,8 +64,8 @@
         <h3 class="producto__nombre">Ecológico Hojiblanca</h3>
         <p class="producto__descripcion">Suave y dulce, ideal para ensaladas, pescados y repostería.</p>
         <p class="producto__precio">9,80 €</p>
-        <a class="producto__enlace" href="#">Más información<span class="solo-lectores"> sobre Virgen Extra Sierra</span></a>
-        <div class="boton" onclick="anadir('Ecológico Hojiblanca')">Añadir al carrito</div>
+        <a class="producto__enlace" href="#">Más información<span class="solo-lectores"> sobre Ecológico Hojiblanca</span></a>
+        <button type="button" class="boton" onclick="anadir('Ecológico Hojiblanca')">Añadir al carrito<span class="solo-lectores">: Ecológico Hojiblanca</span></button>
       </div>
 
     </div>
@@ -102,7 +102,7 @@
     </table>
 
     <h2 class="seccion__titulo">Contacto</h2>
-    <form class="formulario" action="#" method="post">
+    <form class="formulario" id="formulario" action="#" method="post">
       <div class="formulario__campo">
         <label class="formulario__etiqueta" for="nombre">Nombre</label>
         <input class="formulario__control" type="text" id="nombre" name="nombre">
