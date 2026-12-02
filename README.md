@@ -54,7 +54,7 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 
 ## 3. Auditoría automática (antes y después)
 
-Herramienta utilizada (axe DevTools, WAVE o Lighthouse):
+Herramienta utilizada (axe DevTools, WAVE o Lighthouse): Lighthouse
 
 - Resultado **antes** de mis cambios (nº de errores o puntuación):
 
@@ -72,10 +72,35 @@ título «Document» (la herramienta solo avisa de título vacío), alt="logo.pn
 
 (Marca con una X lo que has comprobado y anota qué has visto.)
 
-- [ ] Recorrer la página solo con el teclado (Tab, Mayús+Tab, Enter y Espacio):
-- [ ] Ampliar la página al 200 % y a 400 % (ancho equivalente de 320 px):
-- [ ] Probar el formulario con errores (vacío y con un correo sin @):
-- [ ] Escuchar la página con un lector de pantalla (Orca en Linux, NVDA en Windows) durante al menos un minuto:
+- [X] Recorrer la página solo con el teclado (Tab, Mayús+Tab, Enter y Espacio): 
+
+La regla *:focus { outline: none; } quita el contorno de todo. Pulsas Tab, el foco avanza, pero no ves dónde está en ningún momento.
+Sin enlace de salto. Para llegar al contenido hay que pasar por el logo y los 4 enlaces del menú, en cada página.
+«Añadir al carrito» y «Enviar mensaje» eran <div>, así que Tab los salta y no responden a Enter ni a Espacio.
+
+- [X] Ampliar la página al 200 % y a 400 % (ancho equivalente de 320 px):
+
+El contenido medía 1000 px fijos, y no se adaptaba al ancho de la ventana.
+Al 400 % la cabecera seguía midiendo 1000 px, las tres tarjetas de producto se quedaban en fila y se salían y el formulario medía 520 px.
+Había que desplazarse en horizontal y en vertical para leer una sola línea
+
+- [X] Probar el formulario con errores (vacío y con un correo sin @):
+
+Vacío: los campos Nombre y Correo se ponen con borde rojo y sale un alert() que dice solo «Hay errores en el formulario». No dice cuántos errores hay ni cuáles. Una persona daltónica puede no distinguir el borde rojo, y una persona ciega solo oye el aviso genérico.
+Correo sin @: no da ningún error. El código solo comprueba que el campo no esté vacío.
+Los campos solo tenían placeholder, que desaparece al escribir.
+Con teclado no podías enviarlo, porque el botón era un <div>.
+
+- [X] Escuchar la página con un lector de pantalla (Orca en Linux, NVDA en Windows) durante al menos un minuto:
+
+Idioma: sin lang, el español se leía con la pronunciación del idioma por defecto del lector.
+Título: «Document».
+Logo: leía «logo.png».
+Fotos de producto: sin alt, leía el nombre del fichero o ignoraba la imagen.
+Estructura: sin cabecera, menú, contenido, pie ni <h1>. La lista de encabezados salía desordenada: las secciones eran h4 y los productos h2.
+Lista de enlaces: «haz clic aquí» y «Más información» tres veces seguidas, sin decir sobre qué.
+Botones: el lector leía «Añadir al carrito» como texto normal, sin avisar de que se puede pulsar.
+Tabla: las celdas se leían sueltas, sin saber que «4,90 €» es el precio de la Península, porque no había cabeceras marcadas.
 
 ## 5. Reflexión
 
