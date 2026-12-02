@@ -103,10 +103,22 @@
 
     <h2 class="seccion__titulo">Contacto</h2>
     <form class="formulario" action="#" method="post">
-      <input class="formulario__control" type="text" id="nombre" name="nombre" placeholder="Nombre">
-      <input class="formulario__control" type="text" id="correo" name="correo" placeholder="Correo electrónico">
-      <input class="formulario__control" type="text" id="telefono" name="telefono" placeholder="Teléfono">
-      <textarea class="formulario__control formulario__control--mensaje" id="mensaje" name="mensaje" placeholder="Mensaje"></textarea>
+      <div class="formulario__campo">
+        <label class="formulario__etiqueta" for="nombre">Nombre</label>
+        <input class="formulario__control" type="text" id="nombre" name="nombre">
+      </div>
+      <div class="formulario__campo">
+        <label class="formulario__etiqueta" for="correo">Correo electrónico</label>
+        <input class="formulario__control" type="text" id="correo" name="correo">
+      </div>
+      <div class="formulario__campo">
+        <label class="formulario__etiqueta" for="telefono">Teléfono</label>
+        <input class="formulario__control" type="text" id="telefono" name="telefono">
+      </div>
+      <div class="formulario__campo">
+        <label class="formulario__etiqueta" for="mensaje">Mensaje</label>
+        <textarea class="formulario__control formulario__control--mensaje" id="mensaje" name="mensaje"></textarea>
+      </div>
       <button type="submit" class="boton boton--enviar">Enviar mensaje</button>
     </form>
 

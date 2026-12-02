@@ -119,6 +119,9 @@ a { color: #566614; }
 .formulario__control--mensaje { height: 110px; resize: vertical; }
 .boton--enviar { align-self: flex-start; }
 
+.formulario__campo { display: flex; flex-direction: column; gap: 4px; }
+.formulario__etiqueta { font-weight: bold; color: #2B3318; }
+
 /* Pie */
 .pie { margin-top: 48px; padding: 24px 0; background: #f2f2f2; text-align: center; }
 .pie__texto { margin: 0 0 4px; font-size: 12px; color: #595959; }
