@@ -29,7 +29,7 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 
 | 8 | estilos.css | Colores más oscuros del mismo tono: texto #999 → #595959 (7:1), enlaces #8FA33F → #566614 (6,3:1), precio #E0A43A → #8A5A00 (5,9:1), texto del botón blanco → #2B3318 sobre el amarillo (7,3:1), pie #888 → #595959, borde de campos #ccc → #767676 (4,5:1) | 1.4.3 Contraste mínimo (AA); 1.4.11 Contraste no textual (AA) | Con el contraste original (entre 1,6:1 y 3,2:1) leían mal las personas con baja visión, daltonismo o con sol en la pantalla |
 
-| 9 | estilos.css, regla *:focus | liminado outline: none y definido :focus-visible con contorno de 3 px | 2.4.7 Foco visible (AA) | Quien navega con Tab necesita ver dónde está y sin contorno se perdía |
+| 9 | estilos.css, regla *:focus | eliminado outline: none y definido :focus-visible con contorno de 3 px | 2.4.7 Foco visible (AA) | Quien navega con Tab necesita ver dónde está y sin contorno se perdía |
 
 | 10 | index.html, etiqueta <meta name="viewport"> | Quitados maximum-scale=1 y user-scalable=no | 1.4.4 Cambio de tamaño del texto (AA) | Bloqueaban el zoom en móviles. Ayuda a personas con baja visión |
 

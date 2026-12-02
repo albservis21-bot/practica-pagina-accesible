@@ -98,8 +98,9 @@ a { color: #566614; }
 
 /* Tabla */
 .tabla { border-collapse: collapse; width: 100%; font-size: 14px; }
-.tabla td { padding: 10px 14px; border: 1px solid #dddddd; }
-.tabla__fila--cabecera td { background: #2B3318; color: #ffffff; font-weight: bold; }
+.tabla th, .tabla td { padding: 10px 14px; border: 1px solid #dddddd; text-align: left; }
+.tabla tbody th { font-weight: normal; }
+.tabla__fila--cabecera th { background: #2B3318; color: #ffffff; font-weight: bold; }
 
 /* Formulario */
 .formulario { display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 520px; }
