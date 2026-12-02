@@ -5,7 +5,7 @@ Nombre y apellidos: Alba Serrano Viso
 ## Enlaces
 
 - Repositorio: https://github.com/albservis21-bot/practica-pagina-accesible.git
-- Página publicada (GitHub Pages): 
+- Página publicada (GitHub Pages): https://albservis21-bot.github.io/practica-pagina-accesible/
 
 ## 1. Las 15 mejoras
 
