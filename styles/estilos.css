@@ -2,7 +2,13 @@
 
 * { box-sizing: border-box; }
 
-*:focus { outline: none; }
+:focus-visible {
+  outline: 3px solid #2B3318;
+  outline-offset: 2px;
+}
+
+.saltar:focus-visible { outline-color: #F0B84A; }
+.principal:focus { outline: none; }
 
 body {
   margin: 0;
