@@ -93,6 +93,10 @@ a { color: #566614; }
   font-weight: bold;
   border-radius: 6px;
   cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  border: 0;
 }
 .carrito { margin-top: 16px; font-size: 15px; }
 

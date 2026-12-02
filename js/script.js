@@ -31,3 +31,8 @@ function enviar() {
 
   alert('Mensaje enviado');
 }
+
+document.getElementById('formulario').addEventListener('submit', function (evento) {
+  evento.preventDefault();
+  enviar();
+});

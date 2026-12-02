@@ -33,7 +33,7 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 
 | 10 | index.html, etiqueta <meta name="viewport"> | Quitados maximum-scale=1 y user-scalable=no | 1.4.4 Cambio de tamaño del texto (AA) | Bloqueaban el zoom en móviles. Ayuda a personas con baja visión |
 
-| 11 | estilos.css : .cabecera, .principal, .productos, .producto, .formulario, .hero__texto y @media (max-width: 700px) | Anchos fijos de 1000/320/520 px sustituidos por anchos flexibles (min(1000px, 100% - 32px), flex-wrap,max-width). En pantallas estrechas el texto del hero va debajo de la foto | 1.4.10 Reflujo (AA) | Al ampliar al 400 % o en un móvil de 320 px había que desplazarse en horizontal y ahora no |
+| 11 | estilos.css : .cabecera, .principal, .productos, .producto, .formulario, .hero__texto y @media (max-width: 700px) | Anchos fijos de 1000/320/520 px sustituidos por anchos flexibles (min(1000px, 100% - 32px), flex-wrap,max-width). En pantallas estrechas el texto del hero va debajo de la foto | 1.4.10 Reflujo (AA) | Al ampliar al 400 % o en un móvil de 320 px había que desplazarse en horizontal y ahora no | 
 
 | 12 | index.html, tabla de envíos | Celdas de cabecera pasan de <td> a <th scope="col">; primera columna <th scope="row">; añadidos <thead>, <tbody> y un <caption> oculto visualmente | 1.3.1 Información y relaciones (A) | El lector de pantalla puede decir «Canarias, Precio: 12,90 €» en lugar de leer números sueltos |
 
@@ -50,7 +50,7 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 |------|--------------|---------------|---------|
 | A | El banner que se desplaza tiene un botón «Pausar animación / Reanudar animación» (al pausar muestra el texto completo y estático) y se detiene solo si el sistema tiene prefers-reduced-motion | 2.2.2 Poner en pausa, detener, ocultar (A) | Un texto en movimiento difícil de leer o que distrae perjudica a personas con dislexia, déficit de atención o trastornos vestibulares |
 
-| B | Validación accesible del formulario: novalidate + errores en texto junto a cada campo, aria-invalid, resumen con role="alert", foco al primer campo con error, correo comprobado con `@`, type="email"/tel y autocomplete. Además el contador del carrito es un <output> y se anuncia al cambiar. | 3.3.1 Identificación de errores (A); 3.3.3 Sugerencias ante errores (AA); 1.3.5 Identificar el propósito de la entrada (AA); 4.1.3 Mensajes de estado (AA); 1.4.1 Uso del color (A) | Antes el error era solo un borde rojo y un alert() genérico y no decía qué campo ni qué corregir. ARIA solo donde no hay equivalente nativo (aria-invalid, role="alert") |
+| B | | | |
 
 ## 3. Auditoría automática (antes y después)
 

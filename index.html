@@ -47,7 +47,7 @@
         <p class="producto__descripcion">Equilibrado, con notas de hierba recién cortada y almendra verde.</p>
         <p class="producto__precio">8,90 €</p>
         <a class="producto__enlace" href="#">Más información<span class="solo-lectores"> sobre Virgen Extra Sierra</span></a>
-        <div class="boton" onclick="anadir('Virgen Extra Sierra')">Añadir al carrito</div>
+        <button type="button" class="boton" onclick="anadir('Virgen Extra Sierra')">Añadir al carrito<span class="solo-lectores">: Virgen Extra Sierra</span></button>
       </div>
 
       <div class="producto">
@@ -107,7 +107,7 @@
       <input class="formulario__control" type="text" id="correo" name="correo" placeholder="Correo electrónico">
       <input class="formulario__control" type="text" id="telefono" name="telefono" placeholder="Teléfono">
       <textarea class="formulario__control formulario__control--mensaje" id="mensaje" name="mensaje" placeholder="Mensaje"></textarea>
-      <div class="boton boton--enviar" onclick="enviar()">Enviar mensaje</div>
+      <button type="submit" class="boton boton--enviar">Enviar mensaje</button>
     </form>
 
   </main>
