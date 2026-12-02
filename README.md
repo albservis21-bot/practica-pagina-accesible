@@ -58,7 +58,7 @@ Herramienta utilizada (axe DevTools, WAVE o Lighthouse): Lighthouse
 
 - Resultado **antes** de mis cambios (nº de errores o puntuación):
 
-44 elementos afectados (`color-contrast` 32, `image-alt` 3, `meta-viewport`, `html-has-lang`, `heading-order`, `page-has-heading-one`, `landmark-one-main`, `region` 4)
+Accesibilidad 58/100. Fallos detectados: imágenes sin atributo alt, user-scalable="no" en el viewport, sin landmark <main>, etc.
 
 - Resultado **después** de mis cambios:
 
